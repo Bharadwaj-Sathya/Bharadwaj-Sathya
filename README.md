@@ -7,7 +7,7 @@
 - 🧭 Enthusiast exploring and working in Data Science and Software Engineering.
 - 🌱 Currently learning core concepts in Neural Networks.
 - 💞️ Looking to collaborate on developing real-time projects.
-- 👀 How to reach me [www.bharadwajsathya.com](https://www.bharadwajsathya.com)
+- 👀 How to reach me [www.bharadwajsathya.com]([https://www.bharadwajsathya.com](https://bharadwaj-sathya.github.io/Portfoilo/))
 - 📫 How to reach me: Check social links below.
 
 ## Social Links
